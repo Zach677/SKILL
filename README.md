@@ -88,6 +88,7 @@ SKILL/
 | [`chibi-sticker-sheet`](skills/content/chibi-sticker-sheet/SKILL.md) | Generate a 4×8 chibi sticker sheet from a character reference via Gemini, with alpha keying and 1:1 cell slicing |
 | [`gemini-image-generation`](skills/content/gemini-image-generation/SKILL.md) | Gemini text-to-image and image-to-image generation — style transfer, character consistency, watermark removal |
 | [`gemini-seo-image-assets`](skills/content/gemini-seo-image-assets/SKILL.md) | Generate favicon/OG artwork via Gemini, export icon variants, and wire SEO metadata |
+| [`product-promo-video`](skills/content/product-promo-video/SKILL.md) | Create 1:1 faithful product launch and demo videos (macOS, iOS, Web) with virtual-clock UI Twins, `demo-soundtrack` audio, visual QA gates, and platform/tool references |
 
 ## Agent Integration
 
